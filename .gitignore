@@ -20,3 +20,6 @@ artifacts/*
 
 # Jupyter
 .ipynb_checkpoints/
+
+# Bash Scripts
+*.sh
